@@ -3,7 +3,7 @@
     <EmbeddedResource Include="..\..\files\*.pdf" LinkBase="Files" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Krosoft.Extensions.Testing" Version="2026.12.4.14676" />
+    <PackageReference Include="Krosoft.Extensions.Testing" Version="2026.12.9.14838" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\..\src\Krosoft.Extensions.Pdf\Krosoft.Extensions.Pdf.csproj" />
